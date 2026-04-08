@@ -1,0 +1,45 @@
+# NOTE: This repository is initialized at the home directory.
+# To avoid accidentally committing personal files, we ignore most top-level folders
+# and explicitly allowlist the project folder we want to track.
+
+# macOS / editor noise
+.DS_Store
+.CFUserTextEncoding
+.zprofile
+.zsh_history
+.zsh_sessions/
+.vscode/
+.cursor/
+.streamlit/
+.cache/
+.config/
+.local/
+.npm/
+.matplotlib/
+.claude/
+.gemini/
+.kiro/
+.Trash/
+
+# Home folders (ignored by default)
+Desktop/
+Documents/*
+Downloads/
+Library/
+Movies/
+Music/
+Pictures/
+Public/
+
+# Other local installs/data
+mongodb-macos-aarch64--8.2.6/
+tenure_month.csv
+.antigravity/
+
+# --- Allowlist the GANs project we want to track ---
+!Documents/
+!Documents/Third Year/
+!Documents/Third Year/GANs_project/
+!Documents/Third Year/GANs_project/digital-twin/
+!Documents/Third Year/GANs_project/digital-twin/**
+

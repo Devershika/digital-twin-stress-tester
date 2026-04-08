@@ -1,0 +1,39 @@
+{
+  "n_runs": 2000,
+  "edge_frequency": {
+    "jianjun_village_yunxi_district_china__linxiang_china": 1361,
+    "gryazovets_russia__saint_petersburg_russia": 1387,
+    "baitao_china__wangchang_town_china": 1448,
+    "yiwu_city_china__pujiang_county_dongyang_city_china": 1727,
+    "unknown_start_libya__mellitah_libya": 1880,
+    "liyang_china__gaochun_china": 431,
+    "navarra_spain__lacq_france": 150,
+    "lambertville_united_states__boston_united_states": 28,
+    "vojany_slovakia__uzhhorod_ukraine": 567,
+    "salam_egypt__salam_egypt": 646,
+    "unknown_start_vietnam__ba_ria_vung_tau_vietnam": 50,
+    "qixian_distribution_station_li_village_zhao_town_qixian_county_china__fenyang_gate_station_jianchang_village_fenyang_city_china": 67,
+    "sumatra_indonesia__medan_indonesia": 6,
+    "yelets_russia__kryvyi_rih_ukraine": 30,
+    "jiaocun_town_ning_county_china__xifeng_industrial_park_china": 106,
+    "juyuan_coal_chemical_co_ltd_nanguan_town_lingshi_county_china__renyi_distribution_station_renyi_village_nanguan_town_lingshi_county_china": 13,
+    "farmington_united_states__california_united_states": 59,
+    "yongzhou_china__shaoyang_china": 24,
+    "changtu_county_china__tongliao_economic_zone_china": 15,
+    "mymensingh_bangladesh__unknown_end_bangladesh": 2,
+    "offshore_thailand_thailand__pailin_field_thailand": 2,
+    "kupe_offshore_field_new_zealand__kapuni_new_zealand": 1
+  },
+  "node_frequency": {
+    "sebei_china": 1604,
+    "hanbin_china": 1030,
+    "ras_laffan_industrial_city_qatar": 535,
+    "duolun_county_china": 68,
+    "jekabpils_latvia": 739,
+    "saldanha_bay_lng_terminal_south_africa": 1,
+    "maykop_russia": 1,
+    "gryazovets_russia": 19,
+    "rankweil_austria": 1,
+    "yoshiwara_governor_station_gs_japan": 2
+  }
+}
