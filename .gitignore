@@ -20,6 +20,11 @@
 .gemini/
 .kiro/
 .Trash/
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+Documents/Third Year/GANs_project/digital-twin/src/__pycache__/
 
 # Home folders (ignored by default)
 Desktop/
@@ -39,7 +44,16 @@ tenure_month.csv
 # --- Allowlist the GANs project we want to track ---
 !Documents/
 !Documents/Third Year/
+Documents/Third Year/*
 !Documents/Third Year/GANs_project/
+Documents/Third Year/GANs_project/*
 !Documents/Third Year/GANs_project/digital-twin/
 !Documents/Third Year/GANs_project/digital-twin/**
+
+# Project virtualenv
+Documents/Third Year/GANs_project/digital-twin/.venv/
+
+# Re-ignore python build artifacts within allowlisted project
+Documents/Third Year/GANs_project/digital-twin/**/__pycache__/
+Documents/Third Year/GANs_project/digital-twin/**/*.pyc
 
